@@ -1,0 +1,14 @@
+F:\AutoPK\AutoPKLogin\bin\Debug\net10.0-windows\AutoPKLogin.exe
+F:\AutoPK\AutoPKLogin\bin\Debug\net10.0-windows\AutoPKLogin.deps.json
+F:\AutoPK\AutoPKLogin\bin\Debug\net10.0-windows\AutoPKLogin.runtimeconfig.json
+F:\AutoPK\AutoPKLogin\bin\Debug\net10.0-windows\AutoPKLogin.dll
+F:\AutoPK\AutoPKLogin\bin\Debug\net10.0-windows\AutoPKLogin.pdb
+F:\AutoPK\AutoPKLogin\obj\Debug\net10.0-windows\AutoPKLogin.GeneratedMSBuildEditorConfig.editorconfig
+F:\AutoPK\AutoPKLogin\obj\Debug\net10.0-windows\AutoPKLogin.AssemblyInfoInputs.cache
+F:\AutoPK\AutoPKLogin\obj\Debug\net10.0-windows\AutoPKLogin.AssemblyInfo.cs
+F:\AutoPK\AutoPKLogin\obj\Debug\net10.0-windows\AutoPKLogin.csproj.CoreCompileInputs.cache
+F:\AutoPK\AutoPKLogin\obj\Debug\net10.0-windows\AutoPKLogin.dll
+F:\AutoPK\AutoPKLogin\obj\Debug\net10.0-windows\refint\AutoPKLogin.dll
+F:\AutoPK\AutoPKLogin\obj\Debug\net10.0-windows\AutoPKLogin.pdb
+F:\AutoPK\AutoPKLogin\obj\Debug\net10.0-windows\AutoPKLogin.genruntimeconfig.cache
+F:\AutoPK\AutoPKLogin\obj\Debug\net10.0-windows\ref\AutoPKLogin.dll
